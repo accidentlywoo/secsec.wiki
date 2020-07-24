@@ -52,7 +52,7 @@ javax.servlet.jsp.JspWriter ->PrintWriter.print() + BufferedWriter()
 - application : 
 - config : 레거시
 - pageContext : 
-- page : 
+- page : servlet은 servlet class에서 attribute를 갖을 수 없지만 jsp는 page를 지원해서, jsp 페이지별로 attribute 세팅할 수 있다.
 - exception : <%@ page isErrorPage=true %> 일때만 사용가능
 
 ~Context : 기능을 모아놨다는 의미
