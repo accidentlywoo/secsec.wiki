@@ -56,3 +56,6 @@ javax.servlet.jsp.JspWriter ->PrintWriter.print() + BufferedWriter()
 - exception : <%@ page isErrorPage=true %> 일때만 사용가능
 
 ~Context : 기능을 모아놨다는 의미
+
+## EL(Expression Language)
+jsp에서 제공하는 element의 한계점을 보안하기 위해 새로 추가된 문법
