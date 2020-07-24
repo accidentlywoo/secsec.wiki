@@ -89,3 +89,38 @@ page Attribute > request Attribute > session Attribute > application Attribute
 - cookie
 - initParam
 - pageContext : EL에서 request를 내장객체로 제공하지 않기 때문에 pageContext를 통해서 request에 접근할 수 있다.
+
+EL은 단순 출력만 제공하기 때문에, 이걸 왜쓰지? 라는 생각이 들 정도이다.
+
+-> JSTL 라이브러리 추가해서 JSTL 사용하기!
+
+## JSTL
+maven repository에서 jar파일을 받은 후 WebContent > WEB-INF > lib > 여기에 추가!
+
+jar그대로 넣는다!
+
+Eclipse Dynamic Web Project 기준
+
+Java Resources > Libraries > Web App Libararies > jstl.jar를 찾아서 구성을 보자!
+
+라이브러리를 펼쳤을때 보이는 META-INF아래의 c.tld / fmt.tld파일을 펼쳐보자
+
+xml형식의 tld파일들에서 <short-name></short-name><uri></uri>을
+
+Directive Element - taglib에서 사용한다.
+
+나머지는 MVC모델에 적합하지 않는 모델 (redirect, db..)안씀
+
+### JSTL로 사용할 기능
+- 간단한 프로그램 로직의 구사(자바의 변수 선언, if문, for문 등에 해당하는 로직)
+- 날짜, 시간, 숫자의 포맷
+- 문자열 처리 함수
+
+### c.tld [Core Library]
+- <c:set var="name" value="value">
+ : pageScope의 attribute로 저장이된다. 
+
+- <c:set var="sum" value="${num1+num2}" />
+
+### fmt.tld [Formatting Library]
+### fn.tld [Function Library]
