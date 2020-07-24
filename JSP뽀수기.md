@@ -59,3 +59,33 @@ javax.servlet.jsp.JspWriter ->PrintWriter.print() + BufferedWriter()
 
 ## EL(Expression Language)
 jsp에서 제공하는 element의 한계점을 보안하기 위해 새로 추가된 문법
+
+EL은 null을 빈문자열 ""로 표현한다.
+
+EL식에 있는 데이터 이름을 해석하는 순서는 사용 범위가 좁은 애트리뷰트부터 점점 더 사용 범위가 넓은 애트리뷰트 순으로 진행된다.
+
+${MapType.key}
+```
+${param.key}
+${paramValues.key}
+```
+
+${JavaBeans.property } 
+- 자바빈즈 조건 : public class, public 기본생성자, 프로퍼티용 필드는 private/protect, 프로퍼티용 메서드는 getter/setter
+
+
+
+page Attribute > request Attribute > session Attribute > application Attribute
+
+### EL 내장 객체
+- pageScope
+- requestScope
+- sessionScope
+- applicationScope
+- param
+- paramValues
+- header
+- headerValues
+- cookie
+- initParam
+- pageContext : EL에서 request를 내장객체로 제공하지 않기 때문에 pageContext를 통해서 request에 접근할 수 있다.
