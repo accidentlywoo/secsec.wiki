@@ -7,3 +7,9 @@ Cookie 클래스는 javax.servlet.http 패키지에 속하며, 이 클래스의 
 
 Cookie이용하는 방법
 1. HTML유지하는 방법 -> JavaScript Cookie(BOM)
+2. JavaScript Library
+3. Servlet
+
+쿠키는 문자열만 저장가능
+
+세션은 모든 데이터타입 저장가능
