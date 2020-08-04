@@ -124,3 +124,32 @@ Directive Element - taglib에서 사용한다.
 
 ### fmt.tld [Formatting Library]
 ### fn.tld [Function Library]
+
+## 정리하기
+### EL
+- ${pageScope.a}
+
+= <%=pageContext.getAttribute("a") %>
+
+- ${requestScope.a}
+
+= <%=request.getAttribute("a")%>
+
+- ${sessionScope.a}
+
+= <%=session.getAttribute("a") %>
+
+- ${applicationScope.a}
+
+= <%=application.getAttribute("a")%>
+
+= <%=getServletContext().getAttribute("a")%>
+
+- ${param.a} : null일때 ""출력
+
+= <%=request.getParameter("a")%> : null일때 "null"출력
+
+- ${empty param.a ? "null" : param.a}
+
+= <%= ((request.getParameter("a")==null) || (request.getParameter("a").equals(""))) ? "null" : request.getParameter("a") %>
+
