@@ -4,4 +4,4 @@
 ## [[HTML5 - CSS3]]
 ## [[웹 기술]]
 ## [[JSP뽀수기]]
-## [[Cookie / Session]]
+## [[Cookie / Session / Servlet Life Cycle feat.JSP Life Cycle]]
