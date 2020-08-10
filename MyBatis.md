@@ -44,3 +44,7 @@ property -> VO 컬럼명
 ### One To Many관계에서[Blog와 Post]
 
 <collection property="posts" ofType="Post">
+
+### id 값 설정
+id 값 설정을 하지 않으면 select 결과가 쿼리문 결과와 동일하게 출력된다.
+하지만, 객체처럼 사용하기 위해서는 id값을 지정해서 불필요한 객체생성을 막는다.
